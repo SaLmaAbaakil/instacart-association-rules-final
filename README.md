@@ -1,9 +1,6 @@
 # Association Rules Mining at Large Scale: Instacart Market Basket Analysis
 
 Data Mining project, Master Data Engineering and Artificial Intelligence,
-École Nationale Supérieure de l'Intelligence Artificielle et Sciences des Données (Taroudant).
-
-Author: Salma Abaakil · Supervisor: Adil Baqach
 
 ## 1. Project overview
 
