@@ -1,0 +1,10 @@
+pandas
+numpy
+mlxtend
+matplotlib
+seaborn
+psutil
+scipy
+pyarrow
+jupyter
+ipykernel

@@ -1,0 +1,10 @@
+# Data (not versioned: size and Kaggle licence)
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
